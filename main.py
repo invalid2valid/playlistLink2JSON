@@ -4,8 +4,8 @@ import json
 
 def main():
     # Prompt user for playlist URL
-    # playlist_url = input("Enter YouTube playlist URL: ")
-    playlist_url = "https://youtube.com/playlist?list=PLqIbcnxnnPlu1hY6p9H1ODSb0f4W8xhVq&si=8Jcr78_fl9GJGtf1"
+     playlist_url = input("Enter YouTube playlist URL: ")
+ 
     try:
         # Load the playlist
         playlist = Playlist(playlist_url)
@@ -31,3 +31,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+#   playlist_url = "https://youtube.com/playlist?list=PLqIbcnxnnPlu1hY6p9H1ODSb0f4W8xhVq&si=8Jcr78_fl9GJGtf1"
